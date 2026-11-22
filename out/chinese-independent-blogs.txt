@@ -1316,7 +1316,7 @@ title: 中文独立博客
 @1*://*.blog.waistu.com/*
 @1*://*.cxy0714.github.io/*
 @1*://*.blog.liushen.fun/*
-@1*://*.peter267.github.io/*
+@1*://*.blog.peter267.com/*
 @1*://*.blog.huan99.com/*
 @1*://*.blog.cugxuan.cn/*
 @1*://*.blog.frwalker.top/*
@@ -1609,7 +1609,10 @@ title: 中文独立博客
 @1*://*.waynetalk.com/*
 @1*://*.wxhboy.cn/*
 @1*://*.catsmind.cn/*
+@1*://*.xn--9myv52d.xn--udsye.art/*
 @1*://*.blook.lovestoblog.com/*
 @1*://*.ikangjia.cn/*
 @1*://*.tingfeng347.github.io/*
 @1*://*.wuwei.fun/*
+@1*://*.evan.v-1.top/*
+@1*://*.anagnoraxis.com/*
