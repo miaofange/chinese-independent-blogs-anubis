@@ -1616,3 +1616,5 @@ title: 中文独立博客
 @1*://*.wuwei.fun/*
 @1*://*.evan.v-1.top/*
 @1*://*.anagnoraxis.com/*
+@1*://*.hyoban.cc/*
+@1*://*.outtascope.com/*
