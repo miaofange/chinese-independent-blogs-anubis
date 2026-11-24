@@ -1614,7 +1614,9 @@ title: 中文独立博客
 @1*://*.ikangjia.cn/*
 @1*://*.tingfeng347.github.io/*
 @1*://*.wuwei.fun/*
-@1*://*.evan.v-1.top/*
+@1*://*.evanwindproof.top/*
 @1*://*.anagnoraxis.com/*
 @1*://*.hyoban.cc/*
 @1*://*.outtascope.com/*
+@1*://*.blog.srprolin.com/*
+@1*://*.blog.gogei.top/*
