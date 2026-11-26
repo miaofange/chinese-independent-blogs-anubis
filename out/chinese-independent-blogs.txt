@@ -1622,3 +1622,4 @@ title: 中文独立博客
 @1*://*.blog.gogei.top/*
 @1*://*.benx.ai/*
 @1*://*.blog.muyuzhong.xyz/*
+@1*://*.dot1q.cn/*
