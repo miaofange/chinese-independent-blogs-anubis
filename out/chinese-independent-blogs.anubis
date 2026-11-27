@@ -1605,7 +1605,7 @@ $site=blog.acesheep.com,tag=cn-blog # AceSheep
 $site=blog.l3zc.com,tag=cn-blog # 亂筆
 $site=20131030.xyz,tag=cn-blog # ShuaiQi 的技术博客
 $site=lu.wiki,tag=cn-blog # 迷鹿 MiLu · Leo Lu
-$site=aisurf.cc,tag=cn-blog # AI 冲浪指南
+$site=aikits.cc,tag=cn-blog # AI 冲浪指南
 $site=off-beat.cn,tag=cn-blog # Off-Beat
 $site=103000.vip,tag=cn-blog # 绘念の窝
 $site=wznmickey.com,tag=cn-blog # 静静的小窝
@@ -1627,4 +1627,7 @@ $site=blog.srprolin.com,tag=cn-blog # SrP-BloG
 $site=blog.gogei.top,tag=cn-blog # Gogei 的静默日志
 $site=benx.ai,tag=cn-blog # Dots to Line
 $site=blog.muyuzhong.xyz,tag=cn-blog # 低温笔记 LowTemp Notes
+$site=hellokar.org,tag=cn-blog # Kar'Blog Kar Chan
 $site=dot1q.cn,tag=cn-blog # 坐看云起时 · GitHub 开源情报局
+$site=apple-lab.cn,tag=cn-blog # 极客沙盒 Apple Lab
+$site=vpszhan.com,tag=cn-blog # vpszhan.com - 中文 VPS 选购指南（官网价逐条核对）

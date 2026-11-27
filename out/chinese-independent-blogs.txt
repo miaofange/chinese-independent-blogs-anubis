@@ -1600,7 +1600,7 @@ title: 中文独立博客
 @1*://*.blog.l3zc.com/*
 @1*://*.20131030.xyz/*
 @1*://*.lu.wiki/*
-@1*://*.aisurf.cc/*
+@1*://*.aikits.cc/*
 @1*://*.off-beat.cn/*
 @1*://*.103000.vip/*
 @1*://*.wznmickey.com/*
@@ -1622,4 +1622,7 @@ title: 中文独立博客
 @1*://*.blog.gogei.top/*
 @1*://*.benx.ai/*
 @1*://*.blog.muyuzhong.xyz/*
+@1*://*.hellokar.org/*
 @1*://*.dot1q.cn/*
+@1*://*.apple-lab.cn/*
+@1*://*.vpszhan.com/*
