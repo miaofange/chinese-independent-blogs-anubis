@@ -1626,3 +1626,5 @@ title: 中文独立博客
 @1*://*.dot1q.cn/*
 @1*://*.apple-lab.cn/*
 @1*://*.vpszhan.com/*
+@1*://*.yutengfei.com/*
+@1*://*.lanerc.me/*
