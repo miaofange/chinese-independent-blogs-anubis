@@ -242,7 +242,6 @@ title: 中文独立博客
 @1*://*.larscheng.com/*
 @1*://*.lanhao.name/*
 @1*://*.blog.singee.me/*
-@1*://*.articles.singee.me/*
 @1*://*.mazhuang.org/*
 @1*://*.bmqy.net/*
 @1*://*.hijiangtao.github.io/*
@@ -862,7 +861,6 @@ title: 中文独立博客
 @1*://*.blog.cserwen.com/*
 @1*://*.blog.crrashh.com/*
 @1*://*.areschang.top/*
-@1*://*.nsddd.top/*
 @1*://*.yifeishu.com/*
 @1*://*.onelk.cn/*
 @1*://*.kqh.me/*
@@ -940,7 +938,6 @@ title: 中文独立博客
 @1*://*.weishu.me/*
 @1*://*.blog.verynb.me/*
 @1*://*.blog.skywt.cn/*
-@1*://*.jingine.com/*
 @1*://*.wjd.name/*
 @1*://*.hugeterry.cn/*
 @1*://*.lmmsoft.github.io/*
@@ -1039,7 +1036,6 @@ title: 中文独立博客
 @1*://*.blog.thatcoder.cn/*
 @1*://*.blog.ikeno.top/*
 @1*://*.smiletoyou.cn/*
-@1*://*.blog.c3c.one/*
 @1*://*.suiyan.cc/*
 @1*://*.blog.ctftools.com/*
 @1*://*.blog.renfei.net/*
@@ -1426,7 +1422,6 @@ title: 中文独立博客
 @1*://*.xiangyugongzuoliu.com/*
 @1*://*.imcry.vip/*
 @1*://*.makerjackie.com/*
-@1*://*.vjo.cc/*
 @1*://*.impatrick.blog/*
 @1*://*.cocolia.fun/*
 @1*://*.daolanx.me/*
@@ -1628,3 +1623,10 @@ title: 中文独立博客
 @1*://*.vpszhan.com/*
 @1*://*.yutengfei.com/*
 @1*://*.lanerc.me/*
+@1*://*.halfair.top/*
+@1*://*.honglonglong.com/*
+@1*://*.nnnnzs.cn/*
+@1*://*.jikegang.com/*
+@1*://*.note.noxussj.top/*
+@1*://*.blog.imuxuan.com/*
+@1*://*.aestheticmiuseshare.github.io/*

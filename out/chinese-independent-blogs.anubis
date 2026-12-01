@@ -247,7 +247,6 @@ $site=scottyeung.top,tag=cn-blog # YeungYeah 的乱写地
 $site=larscheng.com,tag=cn-blog # LarsCheng
 $site=lanhao.name,tag=cn-blog # 开发者小蓝
 $site=blog.singee.me,tag=cn-blog # Origin
-$site=articles.singee.me,tag=cn-blog # Bryan's Blog
 $site=mazhuang.org,tag=cn-blog # 码志
 $site=bmqy.net,tag=cn-blog # 北门清燕
 $site=hijiangtao.github.io,tag=cn-blog # Joe's Blog
@@ -867,7 +866,6 @@ $site=blog.sean.taipei,tag=cn-blog # Sean's Note
 $site=blog.cserwen.com,tag=cn-blog # cserwen
 $site=blog.crrashh.com,tag=cn-blog # 云萧的咕咕屋
 $site=areschang.top,tag=cn-blog # Ares Chang的小笔记
-$site=nsddd.top,tag=cn-blog # xiongxinwei的个人博客
 $site=yifeishu.com,tag=cn-blog # 亦非书
 $site=onelk.cn,tag=cn-blog # 李昆博客
 $site=kqh.me,tag=cn-blog # 赫赫文王
@@ -945,7 +943,6 @@ $site=mosuzi.com,tag=cn-blog # Mosu - Mosuzi的博客
 $site=weishu.me,tag=cn-blog # Weishu's Notes
 $site=blog.verynb.me,tag=cn-blog # 晴雀堂
 $site=blog.skywt.cn,tag=cn-blog # SkyWT
-$site=jingine.com,tag=cn-blog # Jing Blog
 $site=wjd.name,tag=cn-blog # 王佳冬中文博客
 $site=hugeterry.cn,tag=cn-blog # HugeTerry-Den
 $site=lmmsoft.github.io,tag=cn-blog # 明明如月的博客
@@ -1044,7 +1041,6 @@ $site=rangotec.com,tag=cn-blog # 千古八方的博客
 $site=blog.thatcoder.cn,tag=cn-blog # 钟意博客
 $site=blog.ikeno.top,tag=cn-blog # ikeno blog
 $site=smiletoyou.cn,tag=cn-blog # Coding手艺人
-$site=blog.c3c.one,tag=cn-blog # AlexSJC 的博客
 $site=suiyan.cc,tag=cn-blog # 碎言博客
 $site=blog.ctftools.com,tag=cn-blog # Dr3@m's Blog
 $site=blog.renfei.net,tag=cn-blog # 任霏博客
@@ -1425,13 +1421,12 @@ $site=blog.mfwt.top,tag=cn-blog # 枫林灯语
 $site=neilmin.com,tag=cn-blog # Neil的自留地
 $site=coderlock.site,tag=cn-blog # 寒夜雨
 $site=blog.224418.xyz,tag=cn-blog # 傥师妹TangShiMei的小空间
-$site=blog.kawabatayasunari.com,tag=cn-blog # QingCCL
+$site=blog.kawabatayasunari.com,tag=cn-blog # Kawabata
 $site=futseyi.com,tag=cn-blog # 謝懿Shine
 $site=alxh.page,tag=cn-blog # 所谓空想
 $site=xiangyugongzuoliu.com,tag=cn-blog # 翔宇工作流
 $site=imcry.vip,tag=cn-blog # 初然忆
 $site=makerjackie.com,tag=cn-blog # MakerJackie
-$site=vjo.cc,tag=cn-blog # 刘郎阁
 $site=impatrick.blog,tag=cn-blog # Im Patrick
 $site=cocolia.fun,tag=cn-blog # cocolia小窝
 $site=daolanx.me,tag=cn-blog # Dax
@@ -1633,3 +1628,10 @@ $site=apple-lab.cn,tag=cn-blog # 极客沙盒 Apple Lab
 $site=vpszhan.com,tag=cn-blog # vpszhan.com - 中文 VPS 选购指南（官网价逐条核对）
 $site=yutengfei.com,tag=cn-blog # Andrew David W.Y. — 研究与实践
 $site=lanerc.me,tag=cn-blog # Alexander
+$site=halfair.top,tag=cn-blog # HalfAirの博客
+$site=honglonglong.com,tag=cn-blog # 轰隆隆小站
+$site=nnnnzs.cn,tag=cn-blog # NNNNzs
+$site=jikegang.com,tag=cn-blog # 极客港
+$site=note.noxussj.top,tag=cn-blog # 菜园前端
+$site=blog.imuxuan.com,tag=cn-blog # ForDeer博客
+$site=aestheticmiuseshare.github.io,tag=cn-blog # Miuseshare艺术主页
