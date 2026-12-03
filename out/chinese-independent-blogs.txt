@@ -1630,3 +1630,4 @@ title: 中文独立博客
 @1*://*.note.noxussj.top/*
 @1*://*.blog.imuxuan.com/*
 @1*://*.aestheticmiuseshare.github.io/*
+@1*://*.blog.neoluminos.net/*
