@@ -1631,3 +1631,8 @@ title: 中文独立博客
 @1*://*.blog.imuxuan.com/*
 @1*://*.aestheticmiuseshare.github.io/*
 @1*://*.blog.neoluminos.net/*
+@1*://*.essay.ink/*
+@1*://*.blog.fantasticmao.cn/*
+@1*://*.corvo.myseu.cn/*
+@1*://*.zoe.im/*
+@1*://*.mm7382.github.io/*
