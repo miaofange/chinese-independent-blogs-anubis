@@ -1636,3 +1636,6 @@ title: 中文独立博客
 @1*://*.corvo.myseu.cn/*
 @1*://*.zoe.im/*
 @1*://*.mm7382.github.io/*
+@1*://*.stometa.dev/*
+@1*://*.yggf.net/*
+@1*://*.photoghenry.wordpress.com/*
