@@ -1195,7 +1195,6 @@ $site=kaffa.im,tag=cn-blog # Kaffa
 $site=val-istar-guo.com,tag=cn-blog # Val.istar.Guo Blog
 $site=timlau.me,tag=cn-blog # 码农小易的博客
 $site=jdjwzx233.cn,tag=cn-blog # jdjwzx233-Blog
-$site=program-think.blogspot.com,tag=cn-blog # 编程随想的博客
 $site=wygxmew.github.io,tag=cn-blog # 乌云盖雪
 $site=xingpingcn.top,tag=cn-blog # 邢平cn-xingpingcn
 $site=chaoniulian.com,tag=cn-blog # 骑行超过牛
@@ -1642,5 +1641,9 @@ $site=corvo.myseu.cn,tag=cn-blog # 我的小米粥分你一半
 $site=zoe.im,tag=cn-blog # Zoe's Blog · AI Infra 与独立开发
 $site=mm7382.github.io,tag=cn-blog # 未來實驗室 · Michael 的 AI 創作與未來日記
 $site=stometa.dev,tag=cn-blog # Stometa
+$site=bug.pm,tag=cn-blog # 像素键盘手
 $site=yggf.net,tag=cn-blog # 一个果粉
 $site=photoghenry.wordpress.com,tag=cn-blog # 摄影流水账
+$site=blog.dimtide.com,tag=cn-blog # Latent Grove · 潜野
+$site=eduardoqian.com,tag=cn-blog # 司云有崖
+$site=hulatu.com,tag=cn-blog # 胡拉图说

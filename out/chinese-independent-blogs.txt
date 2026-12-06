@@ -1190,7 +1190,6 @@ title: 中文独立博客
 @1*://*.val-istar-guo.com/*
 @1*://*.timlau.me/*
 @1*://*.jdjwzx233.cn/*
-@1*://*.program-think.blogspot.com/*
 @1*://*.wygxmew.github.io/*
 @1*://*.xingpingcn.top/*
 @1*://*.chaoniulian.com/*
@@ -1637,5 +1636,9 @@ title: 中文独立博客
 @1*://*.zoe.im/*
 @1*://*.mm7382.github.io/*
 @1*://*.stometa.dev/*
+@1*://*.bug.pm/*
 @1*://*.yggf.net/*
 @1*://*.photoghenry.wordpress.com/*
+@1*://*.blog.dimtide.com/*
+@1*://*.eduardoqian.com/*
+@1*://*.hulatu.com/*
