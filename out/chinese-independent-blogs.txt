@@ -1642,3 +1642,9 @@ title: 中文独立博客
 @1*://*.blog.dimtide.com/*
 @1*://*.eduardoqian.com/*
 @1*://*.hulatu.com/*
+@1*://*.likeit.dev/*
+@1*://*.lymanli.com/*
+@1*://*.claudeu.com/*
+@1*://*.qi-blog.win/*
+@1*://*.pddpdd.cn/*
+@1*://*.bitsflow.org/*
