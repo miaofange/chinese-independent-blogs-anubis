@@ -1273,7 +1273,6 @@ title: 中文独立博客
 @1*://*.taxodium.ink/*
 @1*://*.bducds.com/*
 @1*://*.blog.mmf.moe/*
-@1*://*.wsh233.cn/*
 @1*://*.heggria.site/*
 @1*://*.blog.sehnsucht.top/*
 @1*://*.imrising.cn/*
