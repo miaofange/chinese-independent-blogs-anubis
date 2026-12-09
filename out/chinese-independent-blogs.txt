@@ -1647,3 +1647,5 @@ title: 中文独立博客
 @1*://*.qi-blog.win/*
 @1*://*.pddpdd.cn/*
 @1*://*.bitsflow.org/*
+@1*://*.keyo5.dev/*
+@1*://*.wangzzleo.top/*
