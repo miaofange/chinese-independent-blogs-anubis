@@ -1552,7 +1552,6 @@ title: 中文独立博客
 @1*://*.atin.asia/*
 @1*://*.coffeebook.de5.net/*
 @1*://*.zzhx.cc/*
-@1*://*.warpnav.com/*
 @1*://*.aizhiz.com/*
 @1*://*.kzzxisgod.top/*
 @1*://*.tinkerlog.dpdns.org/*
@@ -1562,7 +1561,6 @@ title: 中文独立博客
 @1*://*.blog.wordtk.com/*
 @1*://*.pre-core.github.io/*
 @1*://*.koimsurai.com/*
-@1*://*.legacyvps.com/*
 @1*://*.yezhaner.net/*
 @1*://*.yishuai.wang/*
 @1*://*.idaju.github.io/*
@@ -1582,7 +1580,6 @@ title: 中文独立博客
 @1*://*.vioulo.com/*
 @1*://*.opengeo.page/*
 @1*://*.getgiffgaff.com/*
-@1*://*.vpslu.com/*
 @1*://*.jiye.funcun.top/*
 @1*://*.pens.me/*
 @1*://*.liuz.cn/*
@@ -1593,7 +1590,6 @@ title: 中文独立博客
 @1*://*.blog.l3zc.com/*
 @1*://*.20131030.xyz/*
 @1*://*.lu.wiki/*
-@1*://*.aikits.cc/*
 @1*://*.off-beat.cn/*
 @1*://*.103000.vip/*
 @1*://*.wznmickey.com/*
@@ -1618,7 +1614,6 @@ title: 中文独立博客
 @1*://*.hellokar.org/*
 @1*://*.dot1q.cn/*
 @1*://*.apple-lab.cn/*
-@1*://*.vpszhan.com/*
 @1*://*.yutengfei.com/*
 @1*://*.lanerc.me/*
 @1*://*.halfair.top/*
@@ -1649,3 +1644,7 @@ title: 中文独立博客
 @1*://*.bitsflow.org/*
 @1*://*.keyo5.dev/*
 @1*://*.wangzzleo.top/*
+@1*://*.saber2pr.top/*
+@1*://*.blog.jxihub.cn/*
+@1*://*.harries.blog/*
+@1*://*.oomecho.cn/*
