@@ -1648,3 +1648,5 @@ title: 中文独立博客
 @1*://*.blog.jxihub.cn/*
 @1*://*.harries.blog/*
 @1*://*.oomecho.cn/*
+@1*://*.albert.gd.cn/*
+@1*://*.blog.83955506.xyz/*
