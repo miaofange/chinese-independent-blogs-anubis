@@ -1365,7 +1365,7 @@ title: 中文独立博客
 @1*://*.ashlord.com/*
 @1*://*.sumi233.top/*
 @1*://*.xieyi.org/*
-@1*://*.yt-blog.top/*
+@1*://*.blog.fgx0.cn/*
 @1*://*.fuwari.oh1.top/*
 @1*://*.krjojo.com/*
 @1*://*.changchen.me/*
@@ -1650,3 +1650,4 @@ title: 中文独立博客
 @1*://*.oomecho.cn/*
 @1*://*.albert.gd.cn/*
 @1*://*.blog.83955506.xyz/*
+@1*://*.geedea.pro/*
