@@ -1632,7 +1632,7 @@ title: 中文独立博客
 @1*://*.stometa.dev/*
 @1*://*.bug.pm/*
 @1*://*.yggf.net/*
-@1*://*.photoghenry.wordpress.com/*
+@1*://*.blog.phdhhan.cv/*
 @1*://*.blog.dimtide.com/*
 @1*://*.eduardoqian.com/*
 @1*://*.hulatu.com/*
