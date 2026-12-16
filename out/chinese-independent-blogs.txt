@@ -1651,3 +1651,6 @@ title: 中文独立博客
 @1*://*.albert.gd.cn/*
 @1*://*.blog.83955506.xyz/*
 @1*://*.geedea.pro/*
+@1*://*.irubik.cn/*
+@1*://*.xygin.vercel.app/*
+@1*://*.timyefi.github.io/*
