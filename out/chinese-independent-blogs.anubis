@@ -11,7 +11,6 @@ $site=t9t.io,tag=cn-blog # 透明创业实验
 $site=ruanyifeng.com,tag=cn-blog # 阮一峰的网络日志
 $site=coolshell.cn,tag=cn-blog # 酷 壳 – CoolShell
 $site=zhangxinxu.com,tag=cn-blog # 张鑫旭-鑫空间-鑫生活
-$site=time-friend.com,tag=cn-blog # Time Friend
 $site=xiabingbao.com,tag=cn-blog # 蚊子前端博客
 $site=diygod.cc,tag=cn-blog # DIYGod - 写代码是热爱，写到世界充满爱
 $site=macshuo.com,tag=cn-blog # MacTalk-池建强的随想录
@@ -504,7 +503,6 @@ $site=blog.cal1.cn,tag=cn-blog # crblog
 $site=evilcos.me,tag=cn-blog # EVILCOS
 $site=blog.lyunvy.top,tag=cn-blog # Lyunvy's Blog
 $site=blog.priewienv.me,tag=cn-blog # PRIEWIENV's blog
-$site=yystv.cn,tag=cn-blog # 游戏研究社
 $site=ksmeow.moe,tag=cn-blog # KSkun's Blog
 $site=kevinnan.org.cn,tag=cn-blog # Lucas's Blog
 $site=qq52o.me,tag=cn-blog # 沈唁志
@@ -932,7 +930,6 @@ $site=codefine.site,tag=cn-blog # 代码范
 $site=bbbbchan.com,tag=cn-blog # BB酱的博客
 $site=chengzz.com,tag=cn-blog # 诚哥博客
 $site=blog.krisyan.dev,tag=cn-blog # Kris Yan
-$site=ystyle.top,tag=cn-blog # 东方星痕
 $site=anjhon.top,tag=cn-blog # Anjhon’s Blog
 $site=blog.mythsman.com,tag=cn-blog # Mythsman
 $site=blog.huangfusl.net,tag=cn-blog # HuangFuSL's Blog
@@ -975,7 +972,7 @@ $site=tsukistar.fun,tag=cn-blog # 月落星河Tsukistar
 $site=dsy4567.github.io,tag=cn-blog # dsy4567 的小站
 $site=cyrilstudio.top,tag=cn-blog # 梦溪博客
 $site=totapo.netlify.app,tag=cn-blog # Captain的博客
-$site=cytrogen.icu,tag=cn-blog # 万圣节恶魔的领地
+$site=blog.cytrogen.icu,tag=cn-blog # Cytrogen 的个人博客
 $site=blog.dejavu.moe,tag=cn-blog # Dejavu's Blog
 $site=zhaolife.com,tag=cn-blog # zhaolife Blog
 $site=icooper.cc,tag=cn-blog # iCooper
@@ -1005,7 +1002,6 @@ $site=202271.xyz,tag=cn-blog # 醉里博客
 $site=firfor.cn,tag=cn-blog # RBA的技术分享
 $site=nekow.cn,tag=cn-blog # 黑川眠也的猫窝
 $site=newzone.top,tag=cn-blog # LearnData 开源笔记
-$site=styunlen.cn,tag=cn-blog # 九仞之行
 $site=enderfga.cn,tag=cn-blog # Enderfga's blog
 $site=szhshp.org,tag=cn-blog # szhshp 的第三边境研究所
 $site=blog.sunguoqi.com,tag=cn-blog # 小孙同学
@@ -1378,7 +1374,6 @@ $site=fenglielie.top,tag=cn-blog # fenglielie
 $site=zelikk.blogspot.com,tag=cn-blog # ICDYCT我能你也行
 $site=naiwenel.com,tag=cn-blog # 小涵Naiwenel
 $site=blog.52013120.xyz,tag=cn-blog # 繁星点点
-$site=paddysun.top,tag=cn-blog # Under the Sun with Paddy
 $site=argovict.asia,tag=cn-blog # ArgoVICT's blog
 $site=blog.hehouhui.cn,tag=cn-blog # Honesty
 $site=hankmo.com,tag=cn-blog # 墨寒轩
@@ -1473,7 +1468,6 @@ $site=libuyan.top,tag=cn-blog # 李不言的博客
 $site=blog.zopiya.com,tag=cn-blog # 仲平 · 文辑
 $site=moyuin.top,tag=cn-blog # Moyuin's Blog
 $site=changyo.pages.dev,tag=cn-blog # ChangYo's Blog
-$site=xbstack.com,tag=cn-blog # XBSTACK
 $site=zirui.wang,tag=cn-blog # WangZR's Blog
 $site=blog.movcloud.xyz,tag=cn-blog # Sanmussh Blog
 $site=sagasu.art,tag=cn-blog # Sagasu
@@ -1489,7 +1483,6 @@ $site=tomorin.cyou,tag=cn-blog # 0x7c14'blog
 $site=yueqi1sama.github.io,tag=cn-blog # 狐莘月柒的博客
 $site=zicq.com,tag=cn-blog # 智客
 $site=auvetu.com,tag=cn-blog # 云海札记
-$site=notes.yachiyo.im,tag=cn-blog # AI Notes
 $site=zhangluyao.com,tag=cn-blog # Luyao Zhang
 $site=blog.chiyo.uk,tag=cn-blog # 空と海
 $site=cavill.site,tag=cn-blog # 栖迟处
@@ -1500,7 +1493,6 @@ $site=echovic.com,tag=cn-blog # 青雲的博客
 $site=yilinhut.net,tag=cn-blog # 随轩
 $site=thefox.work,tag=cn-blog # pious fox
 $site=leonxie.cn,tag=cn-blog # Leonxieの小窝
-$site=chenbozheng.com,tag=cn-blog # 伯正博客
 $site=tianxingleo.top,tag=cn-blog # tianxingleo的blog
 $site=zanian.vip,tag=cn-blog # 撕心砸念
 $site=tiger.work,tag=cn-blog # 虎行独语
@@ -1532,7 +1524,6 @@ $site=yindongliang.com,tag=cn-blog # LYon's Blog
 $site=moyu.blog,tag=cn-blog # 摸鱼小窝
 $site=nuan1145.eu.cc,tag=cn-blog # 暖暖の小窝
 $site=popsite.cn,tag=cn-blog # 大江小浪
-$site=shuijingwanwq.com,tag=cn-blog # 永夜
 $site=varzy.me,tag=cn-blog # 贼歪
 $site=superdaniel.cn,tag=cn-blog # Daniel的博客
 $site=gaoyu.me,tag=cn-blog # Yu Gao's Blog
@@ -1544,7 +1535,6 @@ $site=imbailey.cn,tag=cn-blog # Bailey's Blog
 $site=hencte.top,tag=cn-blog # 亦幸小阁
 $site=elliothu.me,tag=cn-blog # Elliot's Notes
 $site=kokorotsuki.com,tag=cn-blog # Rei's Commissioned Notebook
-$site=anymesgs.com,tag=cn-blog # 听说了吗？· AI 解读站
 $site=canyuda.top,tag=cn-blog # 灿若繁星
 $site=u1-lab.xiaoxia.io,tag=cn-blog # Tony's Lab
 $site=2019527.xyz,tag=cn-blog # 王志满律师个人博客
@@ -1569,7 +1559,6 @@ $site=koimsurai.com,tag=cn-blog # 宙と木 - 一個寫代碼的人，偶爾造�
 $site=yezhaner.net,tag=cn-blog # 夜旅者
 $site=yishuai.wang,tag=cn-blog # Yishuai · 作品、文字与日常
 $site=idaju.github.io,tag=cn-blog # 橘记
-$site=surfing.salty.vip,tag=cn-blog # Surfing（Robin Min）
 $site=hjr-ovo.github.io,tag=cn-blog # Hjr-ovo的博客
 $site=justgoidea.com,tag=cn-blog # JustGoIdea
 $site=koukyo.site,tag=cn-blog # koukyo.
@@ -1600,7 +1589,6 @@ $site=103000.vip,tag=cn-blog # 绘念の窝
 $site=wznmickey.com,tag=cn-blog # 静静的小窝
 $site=blog.zjackie.ink,tag=cn-blog # 0x1 ZeroINK
 $site=io.hk.cn,tag=cn-blog # 牢废物的博客
-$site=waynetalk.com,tag=cn-blog # 江狐说 WayneTalk - 开源软件、AI 应用与实用工具教程
 $site=wxhboy.cn,tag=cn-blog # Wuxh · 吴小红
 $site=catsmind.cn,tag=cn-blog # 心扉猫
 $site=xn--9myv52d.xn--udsye.art,tag=cn-blog # GallantTarry
@@ -1617,14 +1605,12 @@ $site=blog.gogei.top,tag=cn-blog # Gogei 的静默日志
 $site=benx.ai,tag=cn-blog # Dots to Line
 $site=blog.muyuzhong.xyz,tag=cn-blog # 低温笔记 LowTemp Notes
 $site=hellokar.org,tag=cn-blog # Kar'Blog Kar Chan
-$site=dot1q.cn,tag=cn-blog # 坐看云起时 · GitHub 开源情报局
 $site=apple-lab.cn,tag=cn-blog # 极客沙盒 Apple Lab
 $site=yutengfei.com,tag=cn-blog # Andrew David W.Y. — 研究与实践
 $site=lanerc.me,tag=cn-blog # Alexander
 $site=halfair.top,tag=cn-blog # HalfAirの博客
 $site=honglonglong.com,tag=cn-blog # 轰隆隆小站
 $site=nnnnzs.cn,tag=cn-blog # NNNNzs
-$site=jikegang.com,tag=cn-blog # 极客港
 $site=note.noxussj.top,tag=cn-blog # 菜园前端
 $site=blog.imuxuan.com,tag=cn-blog # ForDeer博客
 $site=aestheticmiuseshare.github.io,tag=cn-blog # Miuseshare艺术主页
@@ -1633,8 +1619,6 @@ $site=essay.ink,tag=cn-blog # Ironben's essay
 $site=blog.fantasticmao.cn,tag=cn-blog # FantasticMao 的博客
 $site=corvo.myseu.cn,tag=cn-blog # 我的小米粥分你一半
 $site=zoe.im,tag=cn-blog # Zoe's Blog · AI Infra 与独立开发
-$site=mm7382.github.io,tag=cn-blog # 未來實驗室 · Michael 的 AI 創作與未來日記
-$site=stometa.dev,tag=cn-blog # Stometa
 $site=bug.pm,tag=cn-blog # 像素键盘手
 $site=yggf.net,tag=cn-blog # 一个果粉
 $site=blog.phdhhan.cv,tag=cn-blog # 摄影流水账
@@ -1643,19 +1627,49 @@ $site=eduardoqian.com,tag=cn-blog # 司云有崖
 $site=hulatu.com,tag=cn-blog # 胡拉图说
 $site=likeit.dev,tag=cn-blog # 蓝色的海角
 $site=lymanli.com,tag=cn-blog # Lyman's Blog
-$site=claudeu.com,tag=cn-blog # 桌面任务手册（CChello 团队）
 $site=qi-blog.win,tag=cn-blog # Qi's Space
-$site=pddpdd.cn,tag=cn-blog # 胖嘟嘟技术网
 $site=bitsflow.org,tag=cn-blog # 观海听涛
 $site=keyo5.dev,tag=cn-blog # Keyo⁵'s Blog
 $site=wangzzleo.top,tag=cn-blog # 八宝粥的博客
 $site=saber2pr.top,tag=cn-blog # 妖梦博客
-$site=blog.jxihub.cn,tag=cn-blog # 行不由径
 $site=harries.blog,tag=cn-blog # Harries Blog™
 $site=oomecho.cn,tag=cn-blog # OOMEcho 的博客
 $site=albert.gd.cn,tag=cn-blog # Albert Yang
-$site=blog.83955506.xyz,tag=cn-blog # 楠神的blog
 $site=geedea.pro,tag=cn-blog # 极客死亡计划
 $site=irubik.cn,tag=cn-blog # irubik · 魔方与 AI 学习笔记
 $site=xygin.vercel.app,tag=cn-blog # Gin的个人博客
 $site=timyefi.github.io,tag=cn-blog # 研究工程笔记
+$site=pystone.net,tag=cn-blog # 石心 · 见林知识笔记
+$site=little-know.com,tag=cn-blog # 一点儿知识
+$site=bluepika.life,tag=cn-blog # Bluepikachu
+$site=1sle29.github.io,tag=cn-blog # 1sle
+$site=blog.dylanwu.space,tag=cn-blog # 瓠樽
+$site=alexhsu.com,tag=cn-blog # Alex Hsu 徐小翔
+$site=lhooq.life,tag=cn-blog # 杜尚此在沙龙
+$site=emptystack.top,tag=cn-blog # 空栈顶
+$site=nelsonboss.ink,tag=cn-blog # 一直游到海水变蓝
+$site=atpx.com,tag=cn-blog # atpX
+$site=brocalife.com,tag=cn-blog # 夜海行舟
+$site=blog.skk.moe,tag=cn-blog # Sukka's Blog
+$site=blog.dyron503.com,tag=cn-blog # dyron503's
+$site=blog.hhpeng.org,tag=cn-blog # H.-H.'s Blog
+$site=yuuikic.com,tag=cn-blog # 桜庭夜 杂话铺子
+$site=javis.me,tag=cn-blog # 查令十字街 84 号
+$site=liujiacai.net,tag=cn-blog # 刘家财的个人网站
+$site=v1sta.xyz,tag=cn-blog # 景の域
+$site=rebel1725.codeberg.page,tag=cn-blog # Rebel Zhang 的博客
+$site=lofilog.com,tag=cn-blog # Lofi'Log 低保真日志
+$site=yumieko.kikowiwu.com,tag=cn-blog # 明琪的日记
+$site=l3on.site,tag=cn-blog # l3on.site
+$site=shutgnblink.blog,tag=cn-blog # 关门说话
+$site=bioez.xyz,tag=cn-blog # 小倪 BioEZ
+$site=cyrus19.cc,tag=cn-blog # CC的数字花园
+$site=ntiy.com,tag=cn-blog # 非理勿试
+$site=goldenriver.site,tag=cn-blog # 金色河流
+$site=memozine.me,tag=cn-blog # Memozine
+$site=ttio.cc,tag=cn-blog # 記緒漂流
+$site=blog.southfox.me,tag=cn-blog # 狐狸反走矣
+$site=blog.bxaw.name,tag=cn-blog # 白熊阿丸的小屋
+$site=leehenry.top,tag=cn-blog # 伏枥之间
+$site=quarkpixel.github.io,tag=cn-blog # Hsuan's Space
+$site=blog.polebug.com,tag=cn-blog # 保持思考、等待、斋戒
