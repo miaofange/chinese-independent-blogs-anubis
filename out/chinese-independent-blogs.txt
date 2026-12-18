@@ -531,7 +531,7 @@ title: 中文独立博客
 @1*://*.phuker.github.io/*
 @1*://*.blog.chenjt.com/*
 @1*://*.kefan.me/*
-@1*://*.amore.ink/*
+@1*://*.are.ink/*
 @1*://*.shoyu.top/*
 @1*://*.renny.ren/*
 @1*://*.bouquetrender.space/*
@@ -1668,3 +1668,10 @@ title: 中文独立博客
 @1*://*.leehenry.top/*
 @1*://*.quarkpixel.github.io/*
 @1*://*.blog.polebug.com/*
+@1*://*.sanlun.bike/*
+@1*://*.blog.konata.vip/*
+@1*://*.tianxianzi.me/*
+@1*://*.jesor.me/*
+@1*://*.yukihane.work/*
+@1*://*.tobyqin.cn/*
+@1*://*.sakurakugu.com/*
