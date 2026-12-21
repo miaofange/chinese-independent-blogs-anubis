@@ -1675,3 +1675,4 @@ title: 中文独立博客
 @1*://*.yukihane.work/*
 @1*://*.tobyqin.cn/*
 @1*://*.sakurakugu.com/*
+@1*://*.gujianzhu.wiki/*
