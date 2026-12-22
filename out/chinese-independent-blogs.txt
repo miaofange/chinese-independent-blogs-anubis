@@ -1676,3 +1676,5 @@ title: 中文独立博客
 @1*://*.tobyqin.cn/*
 @1*://*.sakurakugu.com/*
 @1*://*.gujianzhu.wiki/*
+@1*://*.xu219.cn/*
+@1*://*.timqian.com/*
