@@ -997,6 +997,7 @@ title: 中文独立博客
 @1*://*.firfor.cn/*
 @1*://*.nekow.cn/*
 @1*://*.newzone.top/*
+@1*://*.styunlen.cn/*
 @1*://*.enderfga.cn/*
 @1*://*.szhshp.org/*
 @1*://*.blog.sunguoqi.com/*
@@ -1678,3 +1679,6 @@ title: 中文独立博客
 @1*://*.gujianzhu.wiki/*
 @1*://*.xu219.cn/*
 @1*://*.timqian.com/*
+@1*://*.shenye.indevs.in/*
+@1*://*.0x8.net/*
+@1*://*.blog.83955506.xyz/*
