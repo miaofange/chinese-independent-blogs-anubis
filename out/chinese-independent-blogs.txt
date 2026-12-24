@@ -1682,3 +1682,6 @@ title: 中文独立博客
 @1*://*.shenye.indevs.in/*
 @1*://*.0x8.net/*
 @1*://*.blog.83955506.xyz/*
+@1*://*.sheep5.net/*
+@1*://*.blog.always1ov.com/*
+@1*://*.ikuyo.dev/*
