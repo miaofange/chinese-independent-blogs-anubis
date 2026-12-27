@@ -1686,3 +1686,5 @@ title: 中文独立博客
 @1*://*.blog.always1ov.com/*
 @1*://*.ikuyo.dev/*
 @1*://*.sqhsec.icu/*
+@1*://*.gaocegege.com/*
+@1*://*.gsgundam.com/*
