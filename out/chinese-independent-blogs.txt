@@ -1688,3 +1688,4 @@ title: 中文独立博客
 @1*://*.sqhsec.icu/*
 @1*://*.gaocegege.com/*
 @1*://*.gsgundam.com/*
+@1*://*.trinkle23897.github.io/*
