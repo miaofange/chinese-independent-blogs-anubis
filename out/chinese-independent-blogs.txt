@@ -1568,7 +1568,6 @@ title: 中文独立博客
 @1*://*.deanchen.me/*
 @1*://*.exia.de5.net/*
 @1*://*.vioulo.com/*
-@1*://*.opengeo.page/*
 @1*://*.getgiffgaff.com/*
 @1*://*.jiye.funcun.top/*
 @1*://*.pens.me/*
@@ -1635,7 +1634,7 @@ title: 中文独立博客
 @1*://*.irubik.cn/*
 @1*://*.xygin.vercel.app/*
 @1*://*.timyefi.github.io/*
-@1*://*.pystone.net/*
+@1*://*.perrinyong.com/*
 @1*://*.little-know.com/*
 @1*://*.bluepika.life/*
 @1*://*.1sle29.github.io/*
@@ -1681,7 +1680,6 @@ title: 中文独立博客
 @1*://*.timqian.com/*
 @1*://*.shenye.indevs.in/*
 @1*://*.0x8.net/*
-@1*://*.blog.83955506.xyz/*
 @1*://*.sheep5.net/*
 @1*://*.blog.always1ov.com/*
 @1*://*.ikuyo.dev/*
@@ -1689,3 +1687,9 @@ title: 中文独立博客
 @1*://*.gaocegege.com/*
 @1*://*.gsgundam.com/*
 @1*://*.trinkle23897.github.io/*
+@1*://*.blog.lovlin.cn/*
+@1*://*.qsdqsb.com/*
+@1*://*.xiaoyige.date/*
+@1*://*.flypig.xyz/*
+@1*://*.blog.samoye.bond/*
+@1*://*.xueshi.me/*
