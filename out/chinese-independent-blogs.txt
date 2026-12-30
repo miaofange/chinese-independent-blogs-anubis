@@ -1693,3 +1693,4 @@ title: 中文独立博客
 @1*://*.flypig.xyz/*
 @1*://*.blog.samoye.bond/*
 @1*://*.xueshi.me/*
+@1*://*.hcworld.xyz/*
