@@ -1694,3 +1694,8 @@ title: 中文独立博客
 @1*://*.blog.samoye.bond/*
 @1*://*.xueshi.me/*
 @1*://*.hcworld.xyz/*
+@1*://*.blog.hancic.site/*
+@1*://*.wang-builds.github.io/*
+@1*://*.pmnote.ai/*
+@1*://*.xwz.ljhliu.dpdns.org/*
+@1*://*.xiaomingclassmate.com/*
