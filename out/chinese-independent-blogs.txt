@@ -1699,3 +1699,4 @@ title: 中文独立博客
 @1*://*.pmnote.ai/*
 @1*://*.xwz.ljhliu.dpdns.org/*
 @1*://*.xiaomingclassmate.com/*
+@1*://*.geoqiao.me/*
